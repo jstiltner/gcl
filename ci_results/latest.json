@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-23T18:27:51.241998+00:00",
-  "commit_sha": "e250e96e54eb1957e0bd5b7a566f84679182ce3d",
-  "workflow_run_url": "https://github.com/jstiltner/gcl/actions/runs/45238326245",
+  "generated_at": "2026-11-30T19:30:14.302545+00:00",
+  "commit_sha": "7113e5301b69e5a7339ccc8e3faae73ab98162db",
+  "workflow_run_url": "https://github.com/jstiltner/gcl/actions/runs/46495591655",
   "scale": "ci-small",
   "source": "experiments/derive_real_headline_stats.py",
   "punishment_paradox": {
